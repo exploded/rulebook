@@ -6,7 +6,7 @@ spendingexplorer (`C:\Projects\go\spendingexplorer`), and copies its
 architecture; look there first for a pattern before inventing one.
 
 ## Stack
-Go, stdlib `net/http` ServeMux, `html/template`, HTMX 1.9 (self-hosted),
+Go, stdlib `net/http` ServeMux, `html/template`, HTMX 4.0.2 (self-hosted),
 SQLite (`modernc.org/sqlite`) with sqlc (`internal/db/queries.sql`, run
 `sqlc generate`). Charts are SVG drawn from Go-computed geometry; no JS chart
 library. Templates and static files are `go:embed`-ed (`web/embed.go`).
